@@ -6,6 +6,5 @@ bool isPalindrome(int x) {
         rev = (rev * 10) + (x % 10);
         x /= 10;
     }
-
     return x == rev || x == rev / 10;
 }
